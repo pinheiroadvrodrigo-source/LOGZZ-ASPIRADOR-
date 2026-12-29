@@ -50,13 +50,7 @@ h2{font-size:clamp(21px,5.5vw,26px);text-align:center;font-weight:900;margin:28p
 .wafloat{position:fixed;right:14px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:31;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .wafloat svg{width:32px;height:32px;fill:#fff}
 footer{text-align:center;font-size:12px;color:#94a3b8;padding:20px 16px 76px}
-.pop{position:fixed;inset:0;z-index:50;background:rgba(15,23,42,.72);display:none;align-items:center;justify-content:center;padding:16px}
-.pop.on{display:flex;animation:fd .25s ease-out}
-@keyframes fd{from{opacity:0}to{opacity:1}}
-.pimg{position:relative;width:100%;max-width:460px;animation:up .3s ease-out}
 @keyframes up{from{transform:translateY(30px) scale(.96)}to{transform:none}}
-.pimg img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
-.pimg .x{position:absolute;right:0;top:0;width:15%;aspect-ratio:1;border:0;background:transparent;cursor:pointer;font-size:0}
 .pno{display:block;margin:12px auto 0;color:#fff;font-size:14px;background:none;border:0;text-decoration:underline;cursor:pointer}
 </style>
 </head>
@@ -69,7 +63,7 @@ footer{text-align:center;font-size:12px;color:#94a3b8;padding:20px 16px 76px}
   <section class="ok">
     <div class="ic">✓</div>
     <h1>PARABÉNS! A SUA ENTREGA FOI AGENDADA</h1>
-    <p>Seu <b>Aspirador de Pó Portátil</b> já está separado e vai até você com <b>frete grátis</b>.</p>
+    <p>Seu <b>Aspirador de Pó Portátil</b> foi pedido no site da Logzz, com <b>frete grátis</b>.</p>
   </section>
 
   <h2>Como vai ser a sua entrega</h2>
@@ -86,6 +80,11 @@ footer{text-align:center;font-size:12px;color:#94a3b8;padding:20px 16px 76px}
     Ficou com alguma dúvida sobre a sua entrega? Chame no WhatsApp.<br>
     <a class="wabtn" href="https://wa.me/5591991198584?text=Ol%C3%A1%20Rodrigo%20vi%20sobre%20o%20aspirador%20de%20p%C3%B3%20e%20gostaria%20de%20maiores%20informa%C3%A7%C3%B5es">💬 Falar no WhatsApp</a>
   </div>
+
+  <div class="wa">
+    Também divulgamos uma escova de limpeza elétrica.<br>
+    <a href="https://wa.me/5591991198584?text=Ol%C3%A1%20Rodrigo%20vi%20sobre%20a%20escova%20de%20limpeza%20el%C3%A9trica%20e%20gostaria%20de%20maiores%20informa%C3%A7%C3%B5es" target="_blank" rel="noopener">Perguntar sobre a escova no WhatsApp</a>
+  </div>
 </main>
 
 <footer>Este site é de um afiliado da Logzz e recebe comissão por venda. Não fabricamos, vendemos nem entregamos o produto.<br>
@@ -95,36 +94,5 @@ footer{text-align:center;font-size:12px;color:#94a3b8;padding:20px 16px 76px}
 <a class="wafloat" href="https://wa.me/5591991198584?text=Ol%C3%A1%20Rodrigo%20vi%20sobre%20o%20aspirador%20de%20p%C3%B3%20e%20gostaria%20de%20maiores%20informa%C3%A7%C3%B5es" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.8 9.9 5.2 16 5.2s11 4.6 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg></a>
 
 
-<!-- POP-UP DE NOVA OFERTA (aparece quando a pessoa tenta sair da página) -->
-<div class="pop" id="pop" role="dialog" aria-modal="true" aria-label="Oferta especial: Escova de Limpeza Elétrica 9 em 1">
-  <div class="pimg">
-    <!-- Botão do pop-up leva para o WhatsApp do Rodrigo -->
-    <a id="popbtn" href="https://wa.me/5591991198584?text=Ol%C3%A1%20Rodrigo%20vi%20sobre%20a%20escova%20de%20limpeza%20el%C3%A9trica%20e%20gostaria%20de%20maiores%20informa%C3%A7%C3%B5es" target="_blank" rel="noopener"><img src="../popup-escova.webp" width="900" height="822" alt="Escova de Limpeza Elétrica 9 em 1 recarregável — de R$199,90 por apenas R$97,38. Quero aproveitar"></a>
-    <button class="x" type="button" aria-label="Fechar">×</button>
-    <button class="pno" type="button">Não, obrigado</button>
-  </div>
-</div>
-
-<script>
-// Pop-up de saída: aparece 1 vez quando a pessoa tenta sair
-(function(){
-  var pop=document.getElementById('pop'), shown=false;
-  function open(){ if(shown) return; shown=true; pop.classList.add('on'); }
-  function close(){ pop.classList.remove('on'); }
-  pop.querySelector('.x').onclick=close;
-  pop.querySelector('.pno').onclick=close;
-  pop.addEventListener('click',function(e){ if(e.target===pop) close(); });
-  // Computador: mouse saindo pelo topo da tela
-  document.addEventListener('mouseout',function(e){ if(!e.relatedTarget && e.clientY<10) open(); });
-  // Celular: botão "voltar"
-  try{ history.pushState({p:1},''); }catch(e){}
-  window.addEventListener('popstate',function(){ if(!shown){ open(); try{ history.pushState({p:1},''); }catch(e){} } });
-  // Celular: rolou rápido para cima (gesto de quem vai sair)
-  var lastY=window.scrollY, lastT=Date.now();
-  window.addEventListener('scroll',function(){ var y=window.scrollY,t=Date.now(); if(lastY-y>120 && t-lastT<250 && y<200) open(); lastY=y; lastT=t; },{passive:true});
-  // Garantia: se não saiu, mostra depois de 25 segundos
-  setTimeout(open,25000);
-})();
-</script>
 </body>
 </html>
