@@ -1,12 +1,20 @@
-/* Mede visitas e cliques de saída das presells para o painel (/painel/).
+/* Mede visitas e cliques de saída das páginas.
    Não guarda IP, nome ou e-mail e não atrasa o clique: se falhar, a página segue normal.
-   Uso: <script src="/rastreio.js" data-produto="revera" defer></script> */
+   Uso: <script src="/rastreio.js" data-produto="revera" defer></script>
+   Abrir a página com #nao-contar no fim do endereço deixa de contar este aparelho; #contar volta a contar. */
 (function () {
   var tag = document.currentScript;
   var produto = tag && tag.getAttribute("data-produto");
   if (!produto || navigator.webdriver) return;
   var ENDERECO = "https://olvvrkhrxkbwnfgbgesc.supabase.co/functions/v1/rastreio/evento";
-  try { if (localStorage.getItem("painel_ignorar") === "1") return; } catch (e) {}
+  try {
+    if (location.hash === "#nao-contar" || location.hash === "#contar") {
+      var ignorar = location.hash === "#nao-contar";
+      localStorage.setItem("painel_ignorar", ignorar ? "1" : "0");
+      alert(ignorar ? "Pronto. As visitas deste aparelho não serão contadas." : "Pronto. As visitas deste aparelho voltam a ser contadas.");
+    }
+    if (localStorage.getItem("painel_ignorar") === "1") return;
+  } catch (e) {}
 
   function novoId() {
     if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
